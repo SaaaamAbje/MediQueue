@@ -69,10 +69,10 @@ export const ForgotPasswordView: React.FC<ForgotPasswordViewProps> = ({ onNaviga
   return (
     <div className="flex-1 flex flex-col justify-center py-6">
       <div className="sm:mx-auto sm:w-full sm:max-w-md text-center">
-        <div className="mx-auto w-16 h-16 rounded-2xl bg-white flex items-center justify-center overflow-hidden shadow-lg shadow-blue-600/10 mb-3 ring-1 ring-slate-100">
+        <div className="mx-auto w-16 h-16 rounded-2xl bg-[#19449b] flex items-center justify-center overflow-hidden shadow-lg shadow-blue-600/10 mb-3 ring-1 ring-white/40">
           <img 
-            src="/assets/images/mediqueue_logo.jpg" 
-            alt="MediQueue Clinical Logo" 
+            src="/assets/aistudio/channels4_profile_ec4d2984.jpg" 
+            alt="Makati Medical Center Logo" 
             className="w-full h-full object-cover"
             referrerPolicy="no-referrer"
           />
@@ -81,7 +81,7 @@ export const ForgotPasswordView: React.FC<ForgotPasswordViewProps> = ({ onNaviga
           Reset Password
         </h2>
         <p className="mt-1 text-sm text-slate-600">
-          Recover access to your MediQueue Clinical patient or clinic account
+          Recover access to your Makati Medical Center patient or clinic account
         </p>
       </div>
 

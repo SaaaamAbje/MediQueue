@@ -395,7 +395,7 @@ export const ContactlessQrModal: React.FC<ContactlessQrModalProps> = ({
                   <p className="text-teal-800 text-[11px]">
                     1. Open any bank app (BDO, BPI, UnionBank, RCBC) or e-Wallet (GCash, Maya).<br />
                     2. Tap "Scan QR" and point at the QR code above.<br />
-                    3. Confirm payment of ₱{invoice.total_amount.toLocaleString()} to MediQueue.
+                    3. Confirm payment of ₱{invoice.total_amount.toLocaleString()} to Makati Medical Center.
                   </p>
                 </div>
               </div>

@@ -60,7 +60,7 @@ export const RegisterView: React.FC<RegisterViewProps> = ({ onNavigate }) => {
 
     try {
       await register(formData);
-      showToast('success', 'Registration Successful', 'Welcome to MediQueue Clinical! Your patient profile has been created.');
+      showToast('success', 'Registration Successful', 'Welcome to Makati Medical Center! Your patient profile has been created.');
     } catch (err: any) {
       setError(err.message || 'Registration failed. Please verify your information.');
     }
@@ -70,10 +70,10 @@ export const RegisterView: React.FC<RegisterViewProps> = ({ onNavigate }) => {
     <div className="flex-1 flex flex-col justify-center py-6">
       <div className="max-w-2xl mx-auto w-full">
         <div className="text-center mb-8">
-          <div className="mx-auto w-16 h-16 rounded-2xl bg-white flex items-center justify-center overflow-hidden shadow-lg shadow-blue-600/10 mb-3 ring-1 ring-slate-100">
+          <div className="mx-auto w-16 h-16 rounded-2xl bg-[#19449b] flex items-center justify-center overflow-hidden shadow-lg shadow-blue-600/10 mb-3 ring-1 ring-white/40">
             <img 
-              src="/assets/images/mediqueue_logo.jpg" 
-              alt="MediQueue Clinical Logo" 
+              src="/assets/aistudio/channels4_profile_ec4d2984.jpg" 
+              alt="Makati Medical Center Logo" 
               className="w-full h-full object-cover"
               referrerPolicy="no-referrer"
             />

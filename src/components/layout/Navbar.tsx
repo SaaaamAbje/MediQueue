@@ -123,23 +123,23 @@ export const Navbar: React.FC<NavbarProps> = ({
           {isPatient && (
             <>
               <Heart className="w-3.5 h-3.5 text-blue-300" />
-              <span className="font-semibold text-blue-100">MediQueue PATIENT SELF-SERVICE SYSTEM</span>
+              <span className="font-semibold text-blue-100">MAKATI MEDICAL CENTER — PATIENT SELF-SERVICE SYSTEM</span>
               <span className="hidden sm:inline text-blue-200/70">• Online Appointments &amp; Live Queue</span>
             </>
           )}
           {isDoctor && (
             <>
               <Stethoscope className="w-3.5 h-3.5 text-sky-400" />
-              <span className="font-semibold text-sky-100">MediQueue PHYSICIAN CLINICAL WORKSTATION</span>
+              <span className="font-semibold text-sky-100">MAKATI MEDICAL CENTER — PHYSICIAN CLINICAL WORKSTATION</span>
               <span className="hidden sm:inline text-sky-300/70">
-                • {doctor ? `Room ${doctor.room_number}` : 'Room 102'} • MediQueue Outpatient Terminal
+                • {doctor ? `Room ${doctor.room_number}` : 'Room 102'} • Outpatient Terminal
               </span>
             </>
           )}
           {isAdmin && (
             <>
               <Shield className="w-3.5 h-3.5 text-purple-400" />
-              <span className="font-semibold text-purple-100">MediQueue HOSPITAL OPERATIONS &amp; ADMIN CONSOLE</span>
+              <span className="font-semibold text-purple-100">MAKATI MEDICAL CENTER — HOSPITAL OPERATIONS &amp; ADMIN CONSOLE</span>
               <span className="hidden sm:inline text-purple-300/70">• Central Reception &amp; Management</span>
             </>
           )}
@@ -159,20 +159,20 @@ export const Navbar: React.FC<NavbarProps> = ({
               }}
               className="flex items-center gap-2.5 text-left focus:outline-none"
             >
-              <div className="w-10 h-10 rounded-xl flex items-center justify-center overflow-hidden bg-white shadow-sm ring-1 ring-slate-200">
+              <div className="w-10 h-10 rounded-xl flex items-center justify-center overflow-hidden bg-[#19449b] shadow-sm ring-1 ring-slate-200">
                 <img 
-                  src="/assets/images/mediqueue_logo.jpg" 
-                  alt="MediQueue Clinical Logo" 
+                  src="/assets/aistudio/channels4_profile_ec4d2984.jpg" 
+                  alt="Makati Medical Center Logo" 
                   className="w-full h-full object-cover"
                   referrerPolicy="no-referrer"
                 />
               </div>
               <div>
                 <span className="text-lg font-bold tracking-tight text-slate-900 block leading-tight">
-                  MediQueue Clinical
+                  Makati Medical Center
                 </span>
                 <span className="text-[10px] font-semibold text-slate-500 uppercase tracking-wider block">
-                  Hospital Systems
+                  Outpatient Queue System
                 </span>
               </div>
             </button>

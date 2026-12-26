@@ -154,11 +154,11 @@ const AppContent: React.FC = () => {
   if (isLoading) {
     return (
       <div className="min-h-screen bg-slate-900 flex flex-col items-center justify-center text-white p-4">
-        <div className="w-12 h-12 rounded-2xl bg-blue-600 flex items-center justify-center font-bold text-2xl animate-bounce mb-4 shadow-lg shadow-blue-500/30">
-          MediQueue
+        <div className="w-12 h-12 rounded-2xl bg-[#19449b] flex items-center justify-center font-bold text-lg animate-bounce mb-4 shadow-lg shadow-blue-500/30">
+          MMC
         </div>
         <p className="text-sm font-semibold tracking-wide text-slate-300">
-          Initializing MediQueue Clinical Systems...
+          Initializing Makati Medical Center Systems...
         </p>
       </div>
     );
@@ -177,7 +177,7 @@ const AppContent: React.FC = () => {
         {/* Full Screen Background Image */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="/assets/images/hospital_login_bg_1789109420944.jpg" 
+            src="/assets/aistudio/image_b525445c.png" 
             alt="Hospital Background" 
             className="w-full h-full object-cover opacity-60"
             referrerPolicy="no-referrer"
@@ -191,16 +191,16 @@ const AppContent: React.FC = () => {
           <div className="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between">
             {/* System Branding */}
             <div className="flex items-center gap-2.5">
-              <div className="w-9 h-9 rounded-xl flex items-center justify-center overflow-hidden bg-white shadow-sm ring-1 ring-slate-200">
+              <div className="w-9 h-9 rounded-xl flex items-center justify-center overflow-hidden bg-[#19449b] shadow-sm ring-1 ring-slate-200">
                 <img 
-                  src="/assets/images/mediqueue_logo.jpg" 
-                  alt="MediQueue Clinical Logo" 
+                  src="/assets/aistudio/channels4_profile_ec4d2984.jpg" 
+                  alt="Makati Medical Center Logo" 
                   className="w-full h-full object-cover"
                   referrerPolicy="no-referrer"
                 />
               </div>
               <div>
-                <span className="font-bold text-base text-slate-900 tracking-tight">MediQueue Clinical</span>
+                <span className="font-bold text-base text-slate-900 tracking-tight">Makati Medical Center</span>
                 <span className="text-[10px] text-slate-500 font-semibold block -mt-1 uppercase">
                   Hospital Management System
                 </span>
@@ -395,13 +395,13 @@ const AppContent: React.FC = () => {
               }`}
             />
             <span className="font-semibold text-slate-700">
-              {activeSystem === 'patient' && 'MediQueue Clinical Patient Portal Active'}
-              {activeSystem === 'doctor' && 'MediQueue Clinical Physician Clinical Workstation Active'}
-              {activeSystem === 'admin' && 'MediQueue Clinical Hospital Administration Console Active'}
+              {activeSystem === 'patient' && 'Built by Makati Medical Center — Patient Portal Active'}
+              {activeSystem === 'doctor' && 'Built by Makati Medical Center — Physician Clinical Workstation Active'}
+              {activeSystem === 'admin' && 'Built by Makati Medical Center — Hospital Administration Console Active'}
             </span>
           </div>
           <div className="flex items-center gap-3 text-[11px] text-slate-500">
-            <span>Support: +63 917 999 8888</span>
+            <span>Makati Medical Center • Support: +63 917 999 8888</span>
           </div>
         </div>
       </footer>

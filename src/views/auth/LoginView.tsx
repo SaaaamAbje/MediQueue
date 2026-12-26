@@ -67,17 +67,17 @@ export const LoginView: React.FC<LoginViewProps> = ({
     <div className="flex-1 flex flex-col justify-center relative overflow-hidden py-8 px-4 sm:px-6 lg:px-8">
       <div className="relative sm:mx-auto sm:w-full sm:max-w-md text-center">
         {/* Hospital Logo Asset */}
-        <div className="mx-auto w-20 h-20 rounded-3xl bg-white p-3 shadow-xl mb-6 ring-1 ring-slate-100 overflow-hidden">
+        <div className="mx-auto w-20 h-20 rounded-3xl bg-[#19449b] shadow-xl mb-6 ring-1 ring-white/40 overflow-hidden">
           <img 
-            src="/assets/images/mediqueue_logo.jpg" 
-            alt="MediQueue Clinical Logo" 
-            className="w-full h-full object-contain"
+            src="/assets/aistudio/channels4_profile_ec4d2984.jpg" 
+            alt="Makati Medical Center Logo" 
+            className="w-full h-full object-cover"
             referrerPolicy="no-referrer"
           />
         </div>
         
         <h2 className="text-3xl font-extrabold text-slate-900 tracking-tight sm:text-4xl">
-          MediQueue Clinical
+          Makati Medical Center
         </h2>
         <p className="mt-2 text-sm text-slate-600 font-medium">
           {isPatient && 'Patient Self-Service Portal'}
@@ -119,7 +119,7 @@ export const LoginView: React.FC<LoginViewProps> = ({
                   type="email"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  placeholder="user@mediqueue.health"
+                  placeholder="user@makatimed.net.ph"
                   required
                   className="block w-full pl-9 pr-3 py-2 text-xs border border-slate-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 bg-white font-medium"
                 />
@@ -177,7 +177,7 @@ export const LoginView: React.FC<LoginViewProps> = ({
           {isPatient && (
             <div className="mt-6 pt-4 border-t border-slate-100 text-center">
               <p className="text-xs text-slate-600">
-                New patient at MediQueue Clinical?{' '}
+                New patient at Makati Medical Center?{' '}
                 <button
                   type="button"
                   onClick={() => onNavigate('register')}
@@ -188,6 +188,10 @@ export const LoginView: React.FC<LoginViewProps> = ({
               </p>
             </div>
           )}
+
+          <p className="mt-5 text-center text-[11px] font-medium text-slate-400">
+            Built by Makati Medical Center
+          </p>
 
         </div>
       </div>
